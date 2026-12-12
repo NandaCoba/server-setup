@@ -38,6 +38,10 @@ cat <<EOF > "/var/www/$DOMAIN/index.html"
 </head>
 <body>
   <h1>Server Berhasil Setup!</h1>
+  <h1>Ananda Lukman Ramadhan</h1>
+  <h1>04TPLE001</h1>
+  <h1>Hobby Ngoding</h1>
+  <h1>alasan masuk TI karena suka ngoding</h1>
   <p>Website dummy untuk <b>$DOMAIN</b> sudah aktif dan berjalan di Nginx.</p>
 </body>
 </html>
